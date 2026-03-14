@@ -412,6 +412,169 @@ tr:hover td{background:#fafffe}
 .emptyic{font-size:42px;margin-bottom:11px}
 .ok{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:4px;padding:9px 13px;font-size:12px;color:#065f46;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:6px}
 .infotip{background:#fffbe6;border:1px solid #fde68a;border-radius:4px;padding:9px 13px;font-size:11.5px;color:#92400e;margin-bottom:16px}
+
+/* ══════════════════════════════════
+   RESPONSIVE MOBILE
+══════════════════════════════════ */
+
+/* ── Tablet (≤ 1024px) ── */
+@media (max-width: 1024px) {
+  .herogg { grid-template-columns: 1fr 1fr; }
+  .herogg .hc:last-child { grid-column: 1 / -1; height: 200px; }
+  .pg4 { grid-template-columns: repeat(2, 1fr); }
+  .ftrg { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .valg { grid-template-columns: repeat(2, 1fr); }
+  .chg { grid-template-columns: repeat(2, 1fr); }
+  .engg { grid-template-columns: 1fr 1fr; }
+  .npg { grid-template-columns: 1fr 1fr; }
+  .refg { grid-template-columns: repeat(2, 1fr); }
+  .detlay { grid-template-columns: 1fr; }
+  .detsb { position: static; }
+  .llay { grid-template-columns: 1fr; }
+  .filt { position: static; }
+  .pg3 { grid-template-columns: repeat(2, 1fr); }
+  .adm { grid-template-columns: 200px 1fr; }
+  .statg { grid-template-columns: repeat(3, 1fr); }
+  .prjg { grid-template-columns: 1fr; }
+  .cntg { grid-template-columns: 1fr; }
+}
+
+/* ── Mobile (≤ 768px) ── */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .Hi { padding: 0 14px; height: 58px; }
+  .Hlname { display: none; }
+  .Hnav { display: none; }
+  .Hbtn span:not(.Hdot) { display: none; }
+  .Hbtn { padding: 6px 8px; }
+  .Hcbtn { padding: 8px 12px; font-size: 11.5px; margin-left: 2px; }
+  .Hpro-panel { right: -60px; width: 260px; }
+
+  /* HERO */
+  .hero { padding: 24px 0 0; }
+  .herow { padding: 0 14px; }
+  .herot { font-size: 20px; margin-bottom: 18px; }
+  .herogg { grid-template-columns: 1fr; gap: 10px; }
+  .herogg .hc:last-child { grid-column: auto; height: 200px; }
+  .hc { height: 200px; }
+  .hct { font-size: 14px; }
+  .hctx { display: none; }
+
+  /* SECTIONS */
+  .sec { padding: 30px 14px 0; }
+  .sechd { flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 14px; }
+  .sect { font-size: 18px; }
+  .secm { margin-left: 0; }
+
+  /* PROG GRID */
+  .pg4 { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pg3 { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pcimg { height: 140px; }
+  .pcname { font-size: 13px; }
+
+  /* NEWS */
+  .newsg { grid-template-columns: 1fr; }
+  .nf { grid-template-columns: 1fr; }
+  .nfimg { height: 180px; }
+  .ntitle { font-size: 15px; }
+  .nsimg { width: 85px; }
+
+  /* INSTAGRAM */
+  .igg { grid-template-columns: repeat(3, 1fr); gap: 5px; }
+  .igg .igi:nth-child(n+4) { display: none; }
+
+  /* CTA */
+  .cta { padding: 36px 16px; }
+  .ctat { font-size: 19px; }
+
+  /* FOOTER */
+  .ftr { padding: 32px 14px 20px; }
+  .ftrg { grid-template-columns: 1fr 1fr; gap: 20px; }
+  .ftrg > div:first-child { grid-column: 1 / -1; }
+  .ftrbot { flex-direction: column; gap: 6px; text-align: center; }
+
+  /* PAGE HERO */
+  .ph { padding: 18px 14px; }
+  .pht { font-size: 20px; }
+  .phs { font-size: 12px; }
+
+  /* LISTINGS */
+  .llay { padding: 16px 14px 40px; grid-template-columns: 1fr; gap: 16px; }
+  .filt { padding: 14px; }
+  .reshd { flex-direction: column; align-items: flex-start; gap: 8px; }
+
+  /* DETAIL */
+  .detlay { padding: 16px 14px 40px; grid-template-columns: 1fr; gap: 16px; }
+  .detgal { height: 240px; border-radius: 6px; }
+  .dett { font-size: 22px; }
+  .detsp { grid-template-columns: 1fr 1fr; }
+  .detsb { position: static; }
+
+  /* QUI SOMMES NOUS */
+  .chg { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .chn { font-size: 30px; }
+  .engg { grid-template-columns: 1fr; }
+  .valg { grid-template-columns: 1fr 1fr; }
+
+  /* CONTACT */
+  .cntg { grid-template-columns: 1fr; padding: 20px 14px 40px; gap: 16px; }
+  .f2 { grid-template-columns: 1fr; }
+
+  /* ACTUALITÉS */
+  .npg { grid-template-columns: 1fr; }
+  .npimg { height: 180px; }
+
+  /* REFS */
+  .refg { grid-template-columns: 1fr 1fr; gap: 10px; }
+
+  /* AUTRES ACTIVITÉS */
+  .aag { grid-template-columns: 1fr; }
+  .aac { height: 150px; }
+
+  /* OUTILS */
+  .outg { grid-template-columns: 1fr; gap: 10px; }
+
+  /* ADMIN */
+  .adm { grid-template-columns: 1fr; }
+  .asb { display: flex; flex-direction: row; overflow-x: auto; padding: 10px 0; gap: 0; }
+  .asblogo { display: none; }
+  .ani { padding: 8px 14px; font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+  .asep { width: 1px; height: auto; margin: 8px 0; }
+  .act { padding: 16px; }
+  .ahd { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .statg { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .statn { font-size: 22px; }
+  table { font-size: 12px; }
+  th, td { padding: 8px 9px; }
+  .fmp { padding: 16px; }
+  .f2c { grid-template-columns: 1fr; }
+
+  /* CLIENT */
+  .clw { padding: 16px 14px 40px; }
+  .prjg { grid-template-columns: 1fr; }
+
+  /* LOGIN */
+  .lw { padding: 24px 14px; }
+  .lcard { padding: 26px 20px; }
+
+  /* MISC */
+  .deux-col { grid-template-columns: 1fr !important; }
+}
+
+/* ── Small Mobile (≤ 480px) ── */
+@media (max-width: 480px) {
+  .pg4 { grid-template-columns: 1fr; }
+  .pg3 { grid-template-columns: 1fr; }
+  .refg { grid-template-columns: 1fr; }
+  .igg { grid-template-columns: repeat(3, 1fr); }
+  .chg { grid-template-columns: 1fr 1fr; }
+  .herot { font-size: 18px; }
+  .sect { font-size: 17px; }
+  .statg { grid-template-columns: repeat(2, 1fr); }
+  .ftrg { grid-template-columns: 1fr; }
+  .Hcbtn { display: none; }
+}
 `;
 
 // ─── PROG CARD ────────────────────────────────────────────
@@ -442,37 +605,47 @@ function PCard({ l, onClick }) {
 
 // ─── HEADER ───────────────────────────────────────────────
 function Header({ go, proUser, clientUser, onProLogin, onClientLogin, onProLogout, onClientLogout }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = (fn) => { fn && fn(); setMenuOpen(false); };
+
   return (
     <header className="H">
+      <style>{`
+        .burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:38px;height:38px;border:none;background:none;cursor:pointer;padding:4px;margin-left:8px;flex-shrink:0}
+        .burger span{display:block;height:2px;background:#1c3a2d;border-radius:2px;transition:all .25s}
+        .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+        .burger.open span:nth-child(2){opacity:0}
+        .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+        .mob-menu{display:none;position:fixed;top:58px;left:0;right:0;bottom:0;background:#fff;z-index:998;overflow-y:auto;padding:16px 0 40px}
+        .mob-menu.open{display:block}
+        .mob-nav-item{display:block;padding:14px 20px;font-size:15px;font-weight:700;color:#1a1a2e;border-bottom:1px solid #f0f0f0;cursor:pointer;width:100%;text-align:left;border-left:none;border-right:none;border-top:none;background:none;font-family:inherit}
+        .mob-nav-item:hover{color:#1c3a2d;background:#f9fdf9}
+        .mob-nav-sub{padding:10px 20px;font-size:13px;font-weight:600;color:#888;background:#fafafa;cursor:pointer;display:block;width:100%;text-align:left;border:none;font-family:inherit}
+        .mob-nav-sub:hover{color:#1c3a2d}
+        .mob-nav-section{font-size:10px;font-weight:800;color:#bbb;text-transform:uppercase;letter-spacing:.1em;padding:16px 20px 6px;display:block}
+        .mob-nav-cta{margin:16px 20px 0;background:#1c3a2d;color:#fff;border:none;width:calc(100% - 40px);padding:13px;border-radius:5px;font-size:14px;font-weight:800;cursor:pointer;font-family:inherit}
+        .mob-nav-cta.g{background:#27ae60;margin-top:10px}
+        @media(max-width:768px){.burger{display:flex}}
+      `}</style>
+
       <div className="Hi">
-        <button className="Hlogo" onClick={() => go("home")}>
+        <button className="Hlogo" onClick={() => closeMenu(() => go("home"))}>
           <div className="Hlbox">IPN</div>
           <span className="Hlname">IMMOPRO NEUF</span>
         </button>
+
+        {/* NAV DESKTOP */}
         <nav className="Hnav">
-          {/* Logements */}
-          <div className="Hni">
-            <button className="Hnl" onClick={() => go("logements")}>Logements neufs</button>
-          </div>
-          {/* Terrains */}
-          <div className="Hni">
-            <button className="Hnl" onClick={() => go("terrains")}>Terrains à bâtir</button>
-          </div>
-          {/* Entreprise */}
-          <div className="Hni">
-            <button className="Hnl" onClick={() => go("entreprise")}>Immobilier d'Entreprise</button>
-          </div>
-          {/* Qui sommes-nous */}
+          <div className="Hni"><button className="Hnl" onClick={() => go("logements")}>Logements neufs</button></div>
+          <div className="Hni"><button className="Hnl" onClick={() => go("terrains")}>Terrains à bâtir</button></div>
+          <div className="Hni"><button className="Hnl" onClick={() => go("entreprise")}>Immobilier d'Entreprise</button></div>
           <div className="Hni">
             <button className="Hnl">Qui sommes-nous ? <span className="Harr">▼</span></button>
             <div className="Hdd">
               <a onClick={() => go("qui-sommes-nous")}>Présentation générale</a>
-              <a>Nos métiers</a>
-              <a>L'équipe</a>
-              <a>Nos références</a>
+              <a>Nos métiers</a><a>L'équipe</a><a>Nos références</a>
             </div>
           </div>
-          {/* Actualités */}
           <div className="Hni">
             <button className="Hnl">Actualités <span className="Harr">▼</span></button>
             <div className="Hdd">
@@ -482,18 +655,15 @@ function Header({ go, proUser, clientUser, onProLogin, onClientLogin, onProLogou
           </div>
         </nav>
 
+        {/* DROITE DESKTOP */}
         <div className="Hr">
-          {/* ESPACE PRO */}
           <div className="Hpro">
-            <button className="Hbtn">
-              <span className="Hdot">👤</span>
-              {proUser ? proUser.name : "Espace Pro"}
-            </button>
+            <button className="Hbtn"><span className="Hdot">👤</span>{proUser ? proUser.name : "Espace Pro"}</button>
             <div className="Hpro-panel">
               {proUser ? (
                 <>
-                  <p className="Plab">Connecté en tant que</p>
-                  <p className="Ptit">{proUser.name} — {proUser.type}</p>
+                  <p className="Plab">Connecté</p>
+                  <p className="Ptit">{proUser.name}</p>
                   <a className="Plink" onClick={() => go("admin")}>Mon tableau de bord</a>
                   <div className="Pdiv" />
                   <a className="Plink o" onClick={onProLogout}>Se déconnecter</a>
@@ -515,21 +685,51 @@ function Header({ go, proUser, clientUser, onProLogin, onClientLogin, onProLogou
               )}
             </div>
           </div>
-
-          {/* ESPACE CLIENT */}
           {clientUser ? (
-            <button className="Hbtn" onClick={() => go("client")}>
-              <span className="Hdot g">✓</span>
-              <span style={{ color:"#27ae60" }}>Mon Projet</span>
-            </button>
+            <button className="Hbtn" onClick={() => go("client")}><span className="Hdot g">✓</span><span style={{ color:"#27ae60" }}>Mon Projet</span></button>
           ) : (
-            <button className="Hbtn" onClick={onClientLogin}>
-              <span className="Hdot g">👤</span>
-              <span style={{ color:"#27ae60", fontWeight:700 }}>Espace clients</span>
-            </button>
+            <button className="Hbtn" onClick={onClientLogin}><span className="Hdot g">👤</span><span style={{ color:"#27ae60", fontWeight:700 }}>Espace clients</span></button>
           )}
-
           <button className="Hcbtn" onClick={() => go("contact")}>Nous contacter</button>
+        </div>
+
+        {/* BURGER MOBILE */}
+        <button className={`burger${menuOpen ? " open" : ""}`} onClick={() => setMenuOpen(o => !o)} aria-label="Menu">
+          <span /><span /><span />
+        </button>
+      </div>
+
+      {/* MENU MOBILE DÉROULANT */}
+      <div className={`mob-menu${menuOpen ? " open" : ""}`}>
+        <span className="mob-nav-section">Nos programmes</span>
+        <button className="mob-nav-item" onClick={() => closeMenu(() => go("logements"))}>🏠 Logements neufs</button>
+        <button className="mob-nav-item" onClick={() => closeMenu(() => go("terrains"))}>🌿 Terrains à bâtir</button>
+        <button className="mob-nav-item" onClick={() => closeMenu(() => go("entreprise"))}>🏢 Immobilier d'Entreprise</button>
+
+        <span className="mob-nav-section">Qui sommes-nous ?</span>
+        <button className="mob-nav-sub" onClick={() => closeMenu(() => go("qui-sommes-nous"))}>Présentation générale</button>
+        <button className="mob-nav-sub">Nos métiers</button>
+        <button className="mob-nav-sub">L'équipe</button>
+        <button className="mob-nav-sub">Nos références</button>
+
+        <span className="mob-nav-section">Infos & Conseils</span>
+        <button className="mob-nav-sub" onClick={() => closeMenu(() => go("actualites"))}>Actualités</button>
+        <button className="mob-nav-sub">Nos conseils d'expert</button>
+
+        <span className="mob-nav-section">Espaces</span>
+        {proUser ? (
+          <button className="mob-nav-item" onClick={() => closeMenu(() => go("admin"))}>👔 Mon espace Pro</button>
+        ) : (
+          <button className="mob-nav-item" onClick={() => closeMenu(() => onProLogin("Promotion"))}>👔 Espace Pro</button>
+        )}
+        {clientUser ? (
+          <button className="mob-nav-item" onClick={() => closeMenu(() => go("client"))} style={{ color:"#27ae60" }}>✓ Mon Projet</button>
+        ) : (
+          <button className="mob-nav-item" onClick={() => closeMenu(onClientLogin)} style={{ color:"#27ae60" }}>🏠 Espace Clients</button>
+        )}
+
+        <div style={{ padding:"16px 20px 0" }}>
+          <button className="mob-nav-cta" onClick={() => closeMenu(() => go("contact"))}>Nous contacter</button>
         </div>
       </div>
     </header>
